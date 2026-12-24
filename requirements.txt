@@ -1,0 +1,41 @@
+# --- FastAPI Backend & Auth ---
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+email-validator
+python-dotenv
+SQLAlchemy
+PyJWT
+pwdlib[argon2]
+
+# --- Frontend (Streamlit Dashboard & Customer Portal) ---
+streamlit
+requests
+
+# --- Machine Learning & NLP ---
+numpy
+pandas
+scikit-learn
+joblib
+transformers
+torch
+
+# --- RAG Pipeline & Vector Store ---
+langchain-core
+langchain-community
+langchain-text-splitters
+langchain-ollama
+sentence-transformers
+faiss-cpu
+pypdf
+python-docx
+
+# --- Testing ---
+pytest
+
+# --- Notebooks / Model Training & EDA ---
+datasets
+matplotlib
+seaborn
+nltk

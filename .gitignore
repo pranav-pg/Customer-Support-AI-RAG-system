@@ -1,0 +1,37 @@
+# Environment variables & secrets
+.env
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Logs
+logs/
+*.log
+
+# Local SQLite databases
+database/*.db
+data/*.db
+*.db
+
+# Large ML checkpoints & model weights (>100 MB GitHub limit)
+models/distilbert_sentiment/
+*.safetensors
+*.pt
+
+# Backup / scratch files
+*backup*
+* copy.py
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

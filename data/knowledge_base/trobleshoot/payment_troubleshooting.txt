@@ -1,0 +1,39 @@
+SHOPEASE PAYMENT TROUBLESHOOTING GUIDE
+
+1. Accepted payment methods
+We accept Visa, Mastercard and American Express cards, UPI, PayPal and the
+ShopEase Wallet.
+
+2. Card declined
+Check that the card number, expiry date and billing address are correct.
+Make sure the card has enough balance and that online and international
+payments are enabled with your bank.
+If it still fails, call the bank or try a different payment method.
+
+3. Too many failed attempts
+After 3 failed payment attempts, the card is temporarily blocked on
+ShopEase for 24 hours.
+The customer can use another payment method during this time.
+
+4. Money deducted but order not confirmed
+Wait up to 2 hours for the order confirmation email.
+If no confirmation arrives, the amount is automatically reversed within
+5-7 business days.
+If the money is not back after 7 business days, contact support with the
+transaction reference.
+
+5. Charged twice
+A duplicate pending authorisation disappears on its own in 3-5 business days.
+If both charges have been posted to the account, contact support with the order
+ID. The duplicate charge is refunded within 5-7 business days.
+
+6. Coupons
+Only one coupon can be used per order.
+Coupons cannot be applied after the order is placed.
+
+7. Invoices
+The invoice is available within 24 hours after dispatch.
+Go to My Orders and tap "Download Invoice".
+
+8. Security
+Support agents never ask for the full card number, CVV or card PIN.

@@ -1,0 +1,33 @@
+SHOPEASE MOBILE APP TROUBLESHOOTING GUIDE
+
+1. Supported devices
+The ShopEase app works on Android 10 or later and iOS 15 or later.
+The app needs at least 150 MB of free storage.
+Please use app version 4.2 or later.
+
+2. App crashes or freezes
+Step 1: Close the app completely and open it again.
+Step 2: Update the app from the Play Store or App Store.
+Step 3: On Android, go to Settings > Apps > ShopEase > Storage > Clear Cache.
+Step 4: Restart the phone.
+Step 5: Uninstall and reinstall the app.
+Orders and account data are saved on our servers, so nothing is lost when
+reinstalling. You only need to log in again.
+
+3. Login loop
+If the app keeps returning to the login screen, set the phone date and time to
+"Automatic". An incorrect clock breaks secure login.
+
+4. Notifications not arriving
+Open phone Settings > Notifications > ShopEase and switch notifications on.
+Also check that battery saver mode is off for the app.
+
+5. Dark mode
+Go to Profile > Settings > Appearance > Dark.
+
+6. Track an order in the app
+Go to My Orders and tap "Track".
+
+7. Report a bug
+Open Profile > Help > Report a Problem.
+Include the app version and a screenshot.

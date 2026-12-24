@@ -1,0 +1,10 @@
+Payment Methods
+
+Customers can pay using credit cards, debit cards
+and supported online payment methods.
+
+If a payment fails, verify the payment details
+and check the bank account balance.
+
+Do not submit the same payment repeatedly while
+the transaction is pending.

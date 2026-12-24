@@ -1,0 +1,9 @@
+Account Login Troubleshooting
+
+If customers cannot log in, they should first verify
+their registered email address and password.
+
+If the password is incorrect, customers can use the
+Forgot Password option to reset it.
+
+If the issue continues, contact technical support.
